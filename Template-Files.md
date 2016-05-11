@@ -9,7 +9,9 @@ Review elements attributes where elements are known to feature behavioural actio
 do_actions are agreed for review, remove all?
 
 1 Basic first pass cleanup
+
 2 Second pass tokens and do_action review/removal
+
 3 third pass data atts
 
 **Work flow:**
