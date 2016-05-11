@@ -32,7 +32,7 @@ Estimated Completion: approx end of 2.7 or late summer?
 
 * Review components and visual layout aspects, add design where possible within constraints of theme compatibility and parent themes.
 
-Timescales are very lose!   
+_Timescales are very lose!_   
 
 **Weeks 1 - 4**   
 
