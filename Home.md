@@ -39,9 +39,12 @@ _Timescales are very lose!_
 Initial ongoing discovery phase (first two weeks max! ?)
 
 1. Discussions to ratify:
-JS approach - modular? Imath already taking the approach I favour
-Approach to working in new include dirs and template parts to handle breaking out core markup to templates directories
-Any additional aspects needing a lose consensus.
+
+* JS approach - modular? Imath already taking the approach I favour
+
+* Approach to working in new include dirs and template parts to handle breaking out core markup to templates directories
+
+* Any additional aspects needing a lose consensus.
 
 2. Setup github repo
 
