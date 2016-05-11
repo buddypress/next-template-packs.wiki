@@ -45,7 +45,8 @@ Any additional aspects needing a lose consensus.
 
 2. Setup github repo
 
-3. First/Second passes at templates cleanup and token updating
+3. First/Second passes at templates cleanup and token updating - 
+_hnla undertaking - tickets/issue to be created off the back of initial work for tokens, general markup changes, & issues needing discussing._
 
 4. Further clear down/ strip out js to only essential requirements
 
