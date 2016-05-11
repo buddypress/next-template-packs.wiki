@@ -20,12 +20,17 @@ Estimated Completion: approx end of 2.7 or late summer?
 ---
 
 **Primary Tasks**   
-Add template files - basic revision for better markup, clean id/class tokens.
-Wireframes to discover components UI/UX - previous TP wireframes may help as a starting point? - BPDevel Chat wireframes 2012 - karmatosed/buddypress-templates Wireframes as a task can run alongside other tasks as those are being pulled into shape, doing this helps to prevent roadblocks while discussions underway.
-Re-implement JS to be modular (breakup and discard existing)
-Re-factor a primary stylesheet for a more modular ruleset approach.
-Build new template parts for core markup re-factoring.
-Review components and visual layout aspects, add design where possible within constraints of theme compatibility and parent themes.
+* Add template files - basic revision for better markup, clean id/class tokens.
+
+* Wireframes to discover components UI/UX - previous TP wireframes may help as a starting point? - <a href="http://bpdevel.wordpress.com/2012/09/06/wireframe-update-from-developer-chat/">BPDevel Chat wireframes 2012</a> - <a href="https://github.com/karmatosed/buddypress-templates/wiki/Wireframes">karmatosed/buddypress-templates Wireframes</a> as a task can run alongside other tasks as those are being pulled into shape, doing this helps to prevent roadblocks while discussions underway.
+
+* Re-implement JS to be modular (breakup and discard existing)
+
+* Re-factor a primary stylesheet for a more modular ruleset approach.
+
+* Build new template parts for core markup re-factoring.
+
+* Review components and visual layout aspects, add design where possible within constraints of theme compatibility and parent themes.
 
 Timescales are very lose!   
 
