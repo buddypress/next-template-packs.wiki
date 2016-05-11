@@ -12,7 +12,7 @@ do_actions are agreed for review, remove all?
 
 2 Second pass tokens and do_action review/removal
 
-3 third pass data atts
+3 Third pass data atts
 
 **Work flow:**
 
