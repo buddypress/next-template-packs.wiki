@@ -1,1 +1,63 @@
-Welcome to the next-template-packs wiki!
+##Welcome to the next-template-packs wiki!
+###Project Outline, Planning, and Timescale pages
+
+_See menu for detail tasks_
+
+**New Templates Action Plan**:
+
+Outline action plan for development of new templates, 
+
+project scope and implementation
+
+---
+
+Provisional project timescale:
+
+Commences: ASAP - essentially commences from now.
+
+Estimated Completion: approx end of 2.7 or late summer?
+
+---
+
+**Primary Tasks**   
+Add template files - basic revision for better markup, clean id/class tokens.
+Wireframes to discover components UI/UX - previous TP wireframes may help as a starting point? - BPDevel Chat wireframes 2012 - karmatosed/buddypress-templates Wireframes as a task can run alongside other tasks as those are being pulled into shape, doing this helps to prevent roadblocks while discussions underway.
+Re-implement JS to be modular (breakup and discard existing)
+Re-factor a primary stylesheet for a more modular ruleset approach.
+Build new template parts for core markup re-factoring.
+Review components and visual layout aspects, add design where possible within constraints of theme compatibility and parent themes.
+
+Timescales are very lose!   
+
+**Weeks 1 - 4**   
+
+Initial ongoing discovery phase (first two weeks max! ?)
+
+1/ Discussions to ratify:
+JS approach - modular? Imath already taking the approach I favour
+Approach to working in new include dirs and template parts to handle breaking out core markup to templates directories
+Any additional aspects needing a lose consensus.
+
+2/ Setup github repo
+
+3/ Further clear down/ strip out js to only essential requirements
+
+4/ Re-factor a new empty stylesheet to handle primary styles, structure this file along modular lines - modular CSS – BP pattern library.
+
+Requires group discussion to establish the best layout for this file. Agree or not whether we sass things moving forward.
+
+ 
+
+***Weeks 2 - onwards***
+
+Template files can be hacked away at while we might still be discussing/deliberating finer points.
+
+On copies of existing template files, we can begin by stripping out majority of ID's & Class tokens, leaving perhaps only those that are obvious e.g `.bp-lists` to cover generic lists in BP components, `.members-list`for specific, `bp-table`. We can also add tentative `data-*=""` attributes to elements as we go (imath will have some already in place and in use)
+
+Ongoing identification and re-factoring of core markup to template directories, this task spans both old legacy templates and new. We will push these changes as they occur into the new templates see #6844 (this aspect does not need to be 100% completed as it's approach should always be essentially backward compatible, not breaking layouts)
+
+ 
+
+**Weeks 6 - onwards**   
+
+With templates, asset files JS, CSS, and basic stylesheet styles in place or well underway, starting to realize wireframe designs can begin.
