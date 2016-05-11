@@ -33,19 +33,22 @@ Timescales are very lose!
 
 Initial ongoing discovery phase (first two weeks max! ?)
 
-1/ Discussions to ratify:
+1. Discussions to ratify:
 JS approach - modular? Imath already taking the approach I favour
 Approach to working in new include dirs and template parts to handle breaking out core markup to templates directories
 Any additional aspects needing a lose consensus.
 
-2/ Setup github repo
+2. Setup github repo
 
-3/ Further clear down/ strip out js to only essential requirements
+3. First/Second passes at templates cleanup and token updating
 
-4/ Re-factor a new empty stylesheet to handle primary styles, structure this file along modular lines - modular CSS – BP pattern library.
+4. Further clear down/ strip out js to only essential requirements
 
-Requires group discussion to establish the best layout for this file. Agree or not whether we sass things moving forward.
+5. Re-factor a new empty stylesheet to handle primary styles, structure this file along modular lines - modular CSS – BP pattern library.
 
+* Group discussion to establish the best layout for this SCSS/CSS. Agree or not whether we sass things moving forward.
+
+* Group discussion on template markup and token choices to be opened.
  
 
 ***Weeks 2 - onwards***
