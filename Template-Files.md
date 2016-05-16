@@ -19,7 +19,7 @@ do_actions are agreed for review, remove all?
 First & second passes to be attended to by one developer tasked to do
 Having completed a initial pass these task to be opened to a one week discussion period for thoughts view on suitability or addition of markup and tokens/data atts.
 
-### Generic template Markup elements
+### Generic template markup elements
 
 **HTML5**
 How far do we want to use HTML5?
