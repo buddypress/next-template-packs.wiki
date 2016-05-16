@@ -18,3 +18,14 @@ do_actions are agreed for review, remove all?
 
 First & second passes to be attended to by one developer tasked to do
 Having completed a initial pass these task to be opened to a one week discussion period for thoughts view on suitability or addition of markup and tokens/data atts.
+
+### Generic template Markup elements
+
+**HTML5**
+How far do we want to use HTML5?
+
+Whereas many templates, sites, frameworks seemingly use html5, most do so in a very lose fashion and given it is still in very much draft mode with RC not expected until something like 2020, using some elements and atts is not safe, as subject to change.
+
+An example usage thus far is taking the object-nav dir nav instances of ul and converting to be `<menu>`
+
+While this has been done it's not necessarily feeling right. 
