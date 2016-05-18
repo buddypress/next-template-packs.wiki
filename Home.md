@@ -51,7 +51,7 @@ Initial ongoing discovery phase (first two weeks max! ?)
 3. First/Second passes at templates cleanup and token updating - 
 _hnla undertaking - tickets/issue to be created off the back of initial work for tokens, general markup changes, & issues needing discussing._
 
- 3.1 Index Dir templates re-factoring to pull out filters & nav functions to single include files.
+ * Index Dir templates re-factoring to pull out filters & nav functions to single include files.
 
 4. Further clear down/ strip out js to only essential requirements
 
