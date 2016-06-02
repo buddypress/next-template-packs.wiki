@@ -15,7 +15,7 @@ Provisional project timescale:
 
 Commences: ASAP - essentially commences from now. (09/05/16)
 
-Estimated Completion: approx end of 2.7 or late summer?
+Estimated Completion: approx end of 2.8 or late Autumn (fall)?
 
 ---
 
