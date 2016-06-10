@@ -21,30 +21,32 @@ The modules are written as scss partials so take the form of `_activity_update_f
 
 In order that we can look to re-using styles in the context of BP and Theme Compat these partial modular files are located not in the theme directories i.e `/bp-legacy/` or `/bp-nouveau/` but under the cores template directory `/bp-templates/` so we have:
 
-`
-/bp-templates
- shared/
-  styles/
- /bp-nouveau
-`
+
+    /bp-templates
+     shared/
+      styles/
+     /bp-nouveau
+
+
 **Using partials:**
 In our main scss file i.e buddypress.scss we import the partials as required , we import them at a position dictated by the files structure so mainly these files will import to the beginning of their respective sections i.e:
-`
-/**
-*----------------------------------------------------------
-* @section 2.2 - Pagination
-*----------------------------------------------------------
-*/
 
-// Import our generic pagination styles
-@import "../../shared/styles/_bp_pagination";
+    /**
+    *----------------------------------------------------------
+    * @section 2.2 - Pagination
+    *----------------------------------------------------------
+    */
 
-/**
-*-------------------------------------------
-`
+    // Import our generic pagination styles
+    @import "../../shared/styles/_bp_pagination";
+
+    /**
+    *-------------------------------------------
+
 The idea here is simply that when and if a new template pack is being created the dev can simply use these files or modules imported into their stylesheet prior to compilation.
 
 
 These partials wouldn't want to be part of a release build so would likely need to be explicitly excluded from the build process, only available in the src distro.
+
 **Cons**
 Not so much a series of pros or cons but this approach isn't necessarily doing something ultra smart and devs could simply copy a complete main file over to edit.
