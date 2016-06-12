@@ -30,3 +30,5 @@ function my_custom_members_directory_nav_item( $nav_items = array() ) {
 }
 add_filter( 'bp_nouveau_get_members_directory_nav_items', 'my_custom_members_directory_nav_item' );
 ```
+
+You can read about the history of this new way of managing the directory navs in [#16](https://github.com/buddypress/next-template-packs/issues/16)
