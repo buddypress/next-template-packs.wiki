@@ -27,6 +27,8 @@ function my_custom_members_directory_nav_item( $nav_items = array() ) {
      'count'     => 0,         // The count span to use, set it to false to not include this span. 
      'position'  => $position, // The position of the nav
    );
+
+   return $nav_items;
 }
 add_filter( 'bp_nouveau_get_members_directory_nav_items', 'my_custom_members_directory_nav_item' );
 ```
